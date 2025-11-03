@@ -1,0 +1,46 @@
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    font-family: "Montserrat", sans-serif;
+}
+
+:root {
+    font-size: 62.5%;
+}
+
+body {
+    font-size: 1.6rem;
+}
+
+header {
+    background: oklch(27.9% 0.041 260.031);
+    padding-block: 1rem;
+    color: #FFF;
+}
+
+.header-container {
+    max-width: 120rem;
+    margin: 0 auto;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    gap: 2rem;
+
+    ul {
+        display: flex;
+        gap: 4rem;
+        list-style: none;
+
+        a {
+            color: #FFF;
+            text-decoration: none;
+        }
+
+        li:hover {
+            transform: scale(1.1);
+            font-weight: 700;
+            transition: ease-in-out .4s;
+        }
+    }
+}
